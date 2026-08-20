@@ -21,7 +21,7 @@ class Aaqib:
         self.focus         = ["Full-Stack Dev", "AI/ML", "Data Science"]
         self.research       = "MASLD Fibrosis Screening (Active Learning)"
         self.currently      = "Applying for internships & building FYP"
-        self.fun_fact       = "Also run video editing & rental businesses on the side"
+        self.fun_fact       = "Also love to learn new things"
 
     def reach_me(self):
         return "open to internships, freelance & collab"
